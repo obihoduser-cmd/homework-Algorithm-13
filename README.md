@@ -27,6 +27,7 @@ Spanning Tree, MST) и его применение
 <br>Рисунок 3 - Условие задания часть 3
 <br>
 Код:
+
 ```
 #include <iostream>
 #include <vector>
